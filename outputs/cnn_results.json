@@ -1,0 +1,878 @@
+{
+  "seed": 42,
+  "channels": [
+    "FP1-F7",
+    "F7-T7",
+    "T7-P7",
+    "P7-O1",
+    "FP1-F3",
+    "F3-C3",
+    "C3-P3",
+    "P3-O1",
+    "FP2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "FP2-F8",
+    "F8-T8",
+    "T8-P8",
+    "P8-O2",
+    "FZ-CZ",
+    "CZ-PZ"
+  ],
+  "features": [
+    "log_std",
+    "log_rms",
+    "log_range",
+    "log_line_length",
+    "delta_power",
+    "theta_power",
+    "alpha_power",
+    "beta_power"
+  ],
+  "training": [
+    "chb01_03",
+    "chb01_04"
+  ],
+  "validation": [
+    "chb01_15"
+  ],
+  "evaluation": [
+    "chb03_01",
+    "chb03_02"
+  ],
+  "training_seizure_windows": 67,
+  "training_normal_windows": 670,
+  "normalization": "Training recordings only, per-channel mean and standard deviation",
+  "dropout": "Contiguous short gap in every channel in every 1-second window; endpoints retained",
+  "voting": "3 of last 5 binary predictions at probability >= 0.5; first decision at 5 seconds",
+  "latency": "Decision time at end of 1-second buffered window minus annotated onset",
+  "records": [
+    {
+      "record": "chb01_15",
+      "split": "validation",
+      "seconds": 3600,
+      "intervals": [
+        [
+          1732,
+          1772
+        ]
+      ],
+      "scenarios": [
+        {
+          "condition": "clean",
+          "dropout": 0,
+          "mse": null,
+          "mae": null,
+          "accuracy": 0.9872222222222222,
+          "f1": 0.4772727272727273,
+          "roc_auc": 0.8496137640449439,
+          "confusion_matrix": [
+            [
+              3533,
+              27
+            ],
+            [
+              19,
+              21
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 4,
+          "background_hours": 0.9888888888888889,
+          "latencies_seconds": [
+            5.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 4.044943820224719,
+          "mean_latency_seconds": 5.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.1,
+          "mse": 1.795762300491333,
+          "mae": 0.9549739360809326,
+          "accuracy": 0.9869444444444444,
+          "f1": 0.4470588235294118,
+          "roc_auc": 0.8683848314606741,
+          "confusion_matrix": [
+            [
+              3534,
+              26
+            ],
+            [
+              21,
+              19
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 2,
+          "background_hours": 0.9888888888888889,
+          "latencies_seconds": [
+            5.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 2.0224719101123596,
+          "mean_latency_seconds": 5.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.1,
+          "mse": 0.3582764267921448,
+          "mae": 0.4125451445579529,
+          "accuracy": 0.9858333333333333,
+          "f1": 0.41379310344827586,
+          "roc_auc": 0.8463904494382023,
+          "confusion_matrix": [
+            [
+              3531,
+              29
+            ],
+            [
+              22,
+              18
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 4,
+          "background_hours": 0.9888888888888889,
+          "latencies_seconds": [
+            5.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 4.044943820224719,
+          "mean_latency_seconds": 5.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.2,
+          "mse": 1.800208330154419,
+          "mae": 0.9555900692939758,
+          "accuracy": 0.9852777777777778,
+          "f1": 0.4044943820224719,
+          "roc_auc": 0.8741011235955056,
+          "confusion_matrix": [
+            [
+              3529,
+              31
+            ],
+            [
+              22,
+              18
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 2,
+          "background_hours": 0.9888888888888889,
+          "latencies_seconds": [
+            6.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 2.0224719101123596,
+          "mean_latency_seconds": 6.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.2,
+          "mse": 0.8129685521125793,
+          "mae": 0.6251111030578613,
+          "accuracy": 0.9866666666666667,
+          "f1": 0.42857142857142855,
+          "roc_auc": 0.8424087078651685,
+          "confusion_matrix": [
+            [
+              3534,
+              26
+            ],
+            [
+              22,
+              18
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 2,
+          "background_hours": 0.9888888888888889,
+          "latencies_seconds": [
+            6.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 2.0224719101123596,
+          "mean_latency_seconds": 6.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.3,
+          "mse": 1.8021979331970215,
+          "mae": 0.9561992883682251,
+          "accuracy": 0.9841666666666666,
+          "f1": 0.3448275862068966,
+          "roc_auc": 0.8470716292134831,
+          "confusion_matrix": [
+            [
+              3528,
+              32
+            ],
+            [
+              25,
+              15
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 3,
+          "background_hours": 0.9888888888888889,
+          "latencies_seconds": [
+            6.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 3.033707865168539,
+          "mean_latency_seconds": 6.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.3,
+          "mse": 1.2752400636672974,
+          "mae": 0.782161295413971,
+          "accuracy": 0.9841666666666666,
+          "f1": 0.3870967741935484,
+          "roc_auc": 0.7814255617977527,
+          "confusion_matrix": [
+            [
+              3525,
+              35
+            ],
+            [
+              22,
+              18
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 2,
+          "background_hours": 0.9888888888888889,
+          "latencies_seconds": [
+            6.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 2.0224719101123596,
+          "mean_latency_seconds": 6.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.5,
+          "mse": 1.796921968460083,
+          "mae": 0.9548830389976501,
+          "accuracy": 0.9816666666666667,
+          "f1": 0.3125,
+          "roc_auc": 0.799936797752809,
+          "confusion_matrix": [
+            [
+              3519,
+              41
+            ],
+            [
+              25,
+              15
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 3,
+          "background_hours": 0.9888888888888889,
+          "latencies_seconds": [
+            6.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 3.033707865168539,
+          "mean_latency_seconds": 6.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.5,
+          "mse": 2.0903127193450928,
+          "mae": 0.9942507147789001,
+          "accuracy": 0.9602777777777778,
+          "f1": 0.18285714285714286,
+          "roc_auc": 0.7367907303370786,
+          "confusion_matrix": [
+            [
+              3441,
+              119
+            ],
+            [
+              24,
+              16
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 8,
+          "background_hours": 0.9888888888888889,
+          "latencies_seconds": [
+            4.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 8.089887640449438,
+          "mean_latency_seconds": 4.0
+        }
+      ]
+    },
+    {
+      "record": "chb03_01",
+      "split": "held_out_patient",
+      "seconds": 3600,
+      "intervals": [
+        [
+          362,
+          414
+        ]
+      ],
+      "scenarios": [
+        {
+          "condition": "clean",
+          "dropout": 0,
+          "mse": null,
+          "mae": null,
+          "accuracy": 0.8833333333333333,
+          "f1": 0.07488986784140969,
+          "roc_auc": 0.6338592706616946,
+          "confusion_matrix": [
+            [
+              3163,
+              385
+            ],
+            [
+              35,
+              17
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 54,
+          "background_hours": 0.9855555555555555,
+          "latencies_seconds": [
+            13.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 54.79143179255919,
+          "mean_latency_seconds": 13.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.1,
+          "mse": 1.6625577211380005,
+          "mae": 0.5775402188301086,
+          "accuracy": 0.8891666666666667,
+          "f1": 0.08275862068965517,
+          "roc_auc": 0.6407347584771486,
+          "confusion_matrix": [
+            [
+              3183,
+              365
+            ],
+            [
+              34,
+              18
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 48,
+          "background_hours": 0.9855555555555555,
+          "latencies_seconds": [
+            13.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 48.70349492671928,
+          "mean_latency_seconds": 13.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.1,
+          "mse": 0.33235087990760803,
+          "mae": 0.276530385017395,
+          "accuracy": 0.8886111111111111,
+          "f1": 0.08237986270022883,
+          "roc_auc": 0.6401548001040672,
+          "confusion_matrix": [
+            [
+              3181,
+              367
+            ],
+            [
+              34,
+              18
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 52,
+          "background_hours": 0.9855555555555555,
+          "latencies_seconds": [
+            13.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 52.76211950394589,
+          "mean_latency_seconds": 13.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.2,
+          "mse": 1.6400346755981445,
+          "mae": 0.5766227841377258,
+          "accuracy": 0.8972222222222223,
+          "f1": 0.08866995073891626,
+          "roc_auc": 0.6310868528314976,
+          "confusion_matrix": [
+            [
+              3212,
+              336
+            ],
+            [
+              34,
+              18
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 46,
+          "background_hours": 0.9855555555555555,
+          "latencies_seconds": [
+            13.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 46.674182638105975,
+          "mean_latency_seconds": 13.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.2,
+          "mse": 0.6999025940895081,
+          "mae": 0.3818185329437256,
+          "accuracy": 0.8944444444444445,
+          "f1": 0.0821256038647343,
+          "roc_auc": 0.616075687277773,
+          "confusion_matrix": [
+            [
+              3203,
+              345
+            ],
+            [
+              35,
+              17
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 40,
+          "background_hours": 0.9855555555555555,
+          "latencies_seconds": [
+            14.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 40.58624577226607,
+          "mean_latency_seconds": 14.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.3,
+          "mse": 1.6368451118469238,
+          "mae": 0.5762161016464233,
+          "accuracy": 0.9022222222222223,
+          "f1": 0.08333333333333333,
+          "roc_auc": 0.6224199982655451,
+          "confusion_matrix": [
+            [
+              3232,
+              316
+            ],
+            [
+              36,
+              16
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 41,
+          "background_hours": 0.9855555555555555,
+          "latencies_seconds": [
+            13.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 41.60090191657272,
+          "mean_latency_seconds": 13.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.3,
+          "mse": 1.0465127229690552,
+          "mae": 0.46178555488586426,
+          "accuracy": 0.8966666666666666,
+          "f1": 0.07920792079207921,
+          "roc_auc": 0.6645699635764462,
+          "confusion_matrix": [
+            [
+              3212,
+              336
+            ],
+            [
+              36,
+              16
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 33,
+          "background_hours": 0.9855555555555555,
+          "latencies_seconds": [
+            14.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 33.483652762119505,
+          "mean_latency_seconds": 14.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.5,
+          "mse": 1.6345844268798828,
+          "mae": 0.5762792229652405,
+          "accuracy": 0.9155555555555556,
+          "f1": 0.08433734939759036,
+          "roc_auc": 0.6401548001040673,
+          "confusion_matrix": [
+            [
+              3282,
+              266
+            ],
+            [
+              38,
+              14
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 25,
+          "background_hours": 0.9855555555555555,
+          "latencies_seconds": [
+            13.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 25.366403607666292,
+          "mean_latency_seconds": 13.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.5,
+          "mse": 1.565157413482666,
+          "mae": 0.5661693215370178,
+          "accuracy": 0.9008333333333334,
+          "f1": 0.0916030534351145,
+          "roc_auc": 0.6039724438470211,
+          "confusion_matrix": [
+            [
+              3225,
+              323
+            ],
+            [
+              34,
+              18
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 31,
+          "background_hours": 0.9855555555555555,
+          "latencies_seconds": [
+            14.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 31.454340473506203,
+          "mean_latency_seconds": 14.0
+        }
+      ]
+    },
+    {
+      "record": "chb03_02",
+      "split": "held_out_patient",
+      "seconds": 3600,
+      "intervals": [
+        [
+          731,
+          796
+        ]
+      ],
+      "scenarios": [
+        {
+          "condition": "clean",
+          "dropout": 0,
+          "mse": null,
+          "mae": null,
+          "accuracy": 0.8280555555555555,
+          "f1": 0.08567208271787297,
+          "roc_auc": 0.6637754324883038,
+          "confusion_matrix": [
+            [
+              2952,
+              583
+            ],
+            [
+              36,
+              29
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 74,
+          "background_hours": 0.9819444444444444,
+          "latencies_seconds": [
+            16.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 75.36067892503536,
+          "mean_latency_seconds": 16.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.1,
+          "mse": 1.7826050519943237,
+          "mae": 0.626160204410553,
+          "accuracy": 0.8325,
+          "f1": 0.08497723823975721,
+          "roc_auc": 0.6240496137525839,
+          "confusion_matrix": [
+            [
+              2969,
+              566
+            ],
+            [
+              37,
+              28
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 68,
+          "background_hours": 0.9819444444444444,
+          "latencies_seconds": [
+            16.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 69.25035360678925,
+          "mean_latency_seconds": 16.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.1,
+          "mse": 0.5745154023170471,
+          "mae": 0.3332346975803375,
+          "accuracy": 0.8325,
+          "f1": 0.0821917808219178,
+          "roc_auc": 0.6466434555543465,
+          "confusion_matrix": [
+            [
+              2970,
+              565
+            ],
+            [
+              38,
+              27
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 70,
+          "background_hours": 0.9819444444444444,
+          "latencies_seconds": [
+            16.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 71.2871287128713,
+          "mean_latency_seconds": 16.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.2,
+          "mse": 1.7938028573989868,
+          "mae": 0.6269387006759644,
+          "accuracy": 0.8419444444444445,
+          "f1": 0.08077544426494346,
+          "roc_auc": 0.6292677619410293,
+          "confusion_matrix": [
+            [
+              3006,
+              529
+            ],
+            [
+              40,
+              25
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 67,
+          "background_hours": 0.9819444444444444,
+          "latencies_seconds": [
+            16.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 68.23196605374824,
+          "mean_latency_seconds": 16.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.2,
+          "mse": 0.9944626688957214,
+          "mae": 0.4483031630516052,
+          "accuracy": 0.8422222222222222,
+          "f1": 0.0926517571884984,
+          "roc_auc": 0.6140681101077141,
+          "confusion_matrix": [
+            [
+              3003,
+              532
+            ],
+            [
+              36,
+              29
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 66,
+          "background_hours": 0.9819444444444444,
+          "latencies_seconds": [
+            16.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 67.21357850070721,
+          "mean_latency_seconds": 16.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.3,
+          "mse": 1.7898805141448975,
+          "mae": 0.6262547373771667,
+          "accuracy": 0.8533333333333334,
+          "f1": 0.09278350515463918,
+          "roc_auc": 0.6386377978457186,
+          "confusion_matrix": [
+            [
+              3045,
+              490
+            ],
+            [
+              38,
+              27
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 57,
+          "background_hours": 0.9819444444444444,
+          "latencies_seconds": [
+            8.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 58.048090523338054,
+          "mean_latency_seconds": 8.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.3,
+          "mse": 1.4193251132965088,
+          "mae": 0.5381785035133362,
+          "accuracy": 0.8494444444444444,
+          "f1": 0.08754208754208755,
+          "roc_auc": 0.6470307909911871,
+          "confusion_matrix": [
+            [
+              3032,
+              503
+            ],
+            [
+              39,
+              26
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 69,
+          "background_hours": 0.9819444444444444,
+          "latencies_seconds": [
+            16.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 70.26874115983027,
+          "mean_latency_seconds": 16.0
+        },
+        {
+          "condition": "zero_filled",
+          "dropout": 0.5,
+          "mse": 1.7868396043777466,
+          "mae": 0.6253800392150879,
+          "accuracy": 0.8711111111111111,
+          "f1": 0.09375,
+          "roc_auc": 0.6416363834185617,
+          "confusion_matrix": [
+            [
+              3112,
+              423
+            ],
+            [
+              41,
+              24
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 55,
+          "background_hours": 0.9819444444444444,
+          "latencies_seconds": [
+            16.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 56.011315417256014,
+          "mean_latency_seconds": 16.0
+        },
+        {
+          "condition": "interpolated",
+          "dropout": 0.5,
+          "mse": 1.9729784727096558,
+          "mae": 0.645017147064209,
+          "accuracy": 0.8530555555555556,
+          "f1": 0.07678883071553229,
+          "roc_auc": 0.5623283647046023,
+          "confusion_matrix": [
+            [
+              3049,
+              486
+            ],
+            [
+              43,
+              22
+            ]
+          ],
+          "events": 1,
+          "detected_events": 1,
+          "false_alarms": 77,
+          "background_hours": 0.9819444444444444,
+          "latencies_seconds": [
+            16.0
+          ],
+          "event_sensitivity": 1.0,
+          "false_alarms_per_hour": 78.41584158415841,
+          "mean_latency_seconds": 16.0
+        }
+      ]
+    }
+  ],
+  "detector": "CNN",
+  "prediction_suffix": "_cnn",
+  "selected_epoch": 34,
+  "validation_selection": "Highest clean validation F1 at fixed probability threshold 0.5; earliest tie"
+}

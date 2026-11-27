@@ -1,0 +1,8 @@
+/submission/
+/vendor/
+/.tmp/
+/.venv/
+__pycache__/
+*.py[cod]
+/data/**/*.edf
+/data/**/*.part

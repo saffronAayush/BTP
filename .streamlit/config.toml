@@ -1,0 +1,16 @@
+[global]
+developmentMode = false
+
+[server]
+headless = true
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#35d6a3"
+backgroundColor = "#0b1220"
+secondaryBackgroundColor = "#111e32"
+textColor = "#e5eefb"

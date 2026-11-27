@@ -1,0 +1,44 @@
+[
+  {
+    "file": "data\\chb01\\chb01-summary.txt",
+    "bytes": 5355,
+    "sha256": "77e86183845192d147c88a9bb4263c2b4a32e936c6236029770f86ca2ea023db",
+    "source": "https://physionet.org/files/chbmit/1.0.0/chb01/chb01-summary.txt"
+  },
+  {
+    "file": "data\\chb03\\chb03-summary.txt",
+    "bytes": 4935,
+    "sha256": "8d74eb131a96959c7b2aec82215d232dc26c3012c4d98c2a1c5f5dac520f52b4",
+    "source": "https://physionet.org/files/chbmit/1.0.0/chb03/chb03-summary.txt"
+  },
+  {
+    "file": "data\\chb01\\chb01_03.edf",
+    "bytes": 42399744,
+    "sha256": "4c4a95a9b4331aeaadadd538763eb2e735950d9aa615b85ee6246c784be8ae90",
+    "source": "https://physionet.org/files/chbmit/1.0.0/chb01/chb01_03.edf"
+  },
+  {
+    "file": "data\\chb01\\chb01_04.edf",
+    "bytes": 42399744,
+    "sha256": "d91d190b2362697fe2cdef922a593baabadcb12fde437bd8d50c01b084ca9030",
+    "source": "https://physionet.org/files/chbmit/1.0.0/chb01/chb01_04.edf"
+  },
+  {
+    "file": "data\\chb01\\chb01_15.edf",
+    "bytes": 42399744,
+    "sha256": "00157966600e41bec0754d189d4fb92b020b214cb7e559df1421c6dc29ee8eca",
+    "source": "https://physionet.org/files/chbmit/1.0.0/chb01/chb01_15.edf"
+  },
+  {
+    "file": "data\\chb03\\chb03_01.edf",
+    "bytes": 42399744,
+    "sha256": "74f1ebc1334c4d52a132513c8ecab03d15d5b8ecbd91c7fdc71346bf69797d02",
+    "source": "https://physionet.org/files/chbmit/1.0.0/chb03/chb03_01.edf"
+  },
+  {
+    "file": "data\\chb03\\chb03_02.edf",
+    "bytes": 42399744,
+    "sha256": "de8bdcd1f1edd0da5b56d97056ddee16b95d98f6a9ee1d5759342f3cae6b8d22",
+    "source": "https://physionet.org/files/chbmit/1.0.0/chb03/chb03_02.edf"
+  }
+]
